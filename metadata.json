@@ -1,0 +1,6 @@
+{
+  "name": "Bright Future High School",
+  "description": "Official website of Bright Future High School, Hassan Nagar, featuring our academics, admissions, facilities, announcements, gallery, and contact information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
